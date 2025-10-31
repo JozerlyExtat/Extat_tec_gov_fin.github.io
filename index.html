@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Estratégico 2026-2030 - Fundação Josué Montello</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .table-container {
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+        th {
+            position: sticky;
+            top: 0;
+            background-color: #f9fafb;
+            z-index: 10;
+        }
+        td, th {
+            vertical-align: middle;
+        }
+        .sidebar-link.active {
+            background-color: #eef2ff;
+            color: #4338ca;
+            border-left-color: #4f46e5;
+            font-weight: 600;
+        }
+        .sidebar-link {
+            border-left: 4px solid transparent;
+        }
+        h2 {
+            font-size: 2.25rem; /* 36px */
+            font-weight: 800;
+            color: #4f46e5; /* indigo-600 */
+            margin-bottom: 1.5rem; /* mb-6 */
+            padding-bottom: 0.5rem; /* pb-2 */
+            border-bottom: 2px solid #e0e7ff; /* indigo-100 */
+        }
+        h3 {
+            font-size: 1.875rem; /* 30px */
+            font-weight: 700;
+            color: #1f2937; /* gray-800 */
+            margin-bottom: 1.5rem; /* mb-6 */
+            margin-top: 2.5rem; /* mt-10 */
+        }
+        h4 {
+            font-size: 1.25rem; /* 20px */
+            font-weight: 700;
+            color: #4338ca; /* indigo-700 */
+            margin-bottom: 1rem; /* mb-4 */
+        }
+        section {
+            padding-top: 6rem; /* pt-24 */
+            margin-bottom: 2rem; /* mb-8 */
+        }
+        .prose {
+            font-size: 1.125rem; /* text-lg */
+            line-height: 1.75; /* leading-relaxed */
+            color: #374151; /* gray-700 */
+        }
+        .prose p, .prose ul, .prose ol {
+            margin-bottom: 1.5rem;
+        }
+        .prose ul {
+            list-style-type: disc;
+            padding-left: 1.5em;
+        }
+        .prose ol {
+            list-style-type: decimal;
+            padding-left: 1.5em;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <div class="flex">
+        <!-- Barra de Navegação Lateral (Sumário) -->
+        <aside class="w-80 h-screen sticky top-0 bg-white border-r border-slate-200 p-6 flex-shrink-0">
+            <div class="flex items-center space-x-2 mb-8">
+                <div class="bg-indigo-600 p-2 rounded-lg">
+                    <!-- Ícone FJM (genérico) -->
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                </div>
+                <h1 class="text-xl font-bold">Planejamento FJM</h1>
+            </div>
+            <nav id="toc" class="flex flex-col space-y-1 overflow-y-auto" style="height: calc(100vh - 8rem);">
+                <h3 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1 px-3">Sumário Executivo</h3>
+                <a href="#apresentacao" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Apresentação</a>
+                <a href="#grupos-de-interesse" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Grupos de Interesse</a>
+                <a href="#metodologia" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Metodologia</a>
+                <a href="#cronograma-elaboracao" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Cronograma de Elaboração</a>
+                <a href="#estrutura-execucao" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Estrutura de Execução</a>
+                <a href="#diagnostico" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Diagnóstico Organizacional</a>
+                <a href="#analise-ambiente" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Análise de Ambiente (SWOT)</a>
+                <a href="#mapa-risco" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Mapa de Risco (PESTAL)</a>
+                <a href="#identidade" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Identidade Organizacional</a>
+                <a href="#organograma" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Estrutura Organizacional</a>
+                <a href="#estrategias-planejadas" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Estratégias Planejadas</a>
+                <a href="#objetivos-estrategicos" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Objetivos Estratégicos</a>
+                <a href="#metas-kpis" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Metas e Indicadores (KPIs)</a>
+                <a href="#plano-de-acao" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Plano de Ação (Iniciativas)</a>
+                <a href="#orcamento" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Orçamento</a>
+                <a href="#plano-comunicacao" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Plano de Comunicação</a>
+                <a href="#monitoramento" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Implementação e Monitoramento</a>
+                <a href="#mapa-estrategico-final" class="sidebar-link text-slate-700 hover:bg-slate-100 rounded-r-lg p-3 py-2 transition-colors duration-200">Mapa Estratégico</a>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="flex-1 p-10 overflow-auto prose max-w-none">
+            
+            <!-- Título -->
+            <section id="inicio" class="pt-12">
+                <div class="text-center mb-12">
+                    <h1 class="text-6xl font-extrabold text-slate-900 mt-6">FUNDAÇÃO JOSUÉ MONTELLO</h1>
+                    <h2 class="text-5xl font-bold text-indigo-600 mt-2 border-b-0 p-0">PLANEJAMENTO ESTRATÉGICO</h2>
+                    <h3 class="text-4xl font-semibold text-slate-700 mt-2">2026-2030</h3>
+                </div>
+            </section>
+
+            <!-- 1. Apresentação -->
+            <section id="apresentacao">
+                <h2>Apresentação</h2>
+                <p>O Planejamento Estratégico 2026-2030 da Fundação Josué Montello (FJM) é o documento fundamental que orientará as ações, decisões e alocação de recursos da instituição para o próximo ciclo de cinco anos. Nascido de um processo colaborativo e analítico sem precedentes, este plano representa um marco na história da Fundação, sinalizando um ponto de inflexão claro em direção à modernização, proatividade e sustentabilidade.</p>
+                <p>Este documento é o resultado de uma imersão profunda na realidade da FJM. Ouvimos nossos colaboradores, que com precisão cirúrgica apontaram as dores operacionais e os gargalos que limitavam nosso potencial. Analisamos nossa estrutura, nossos processos, nossos sistemas e nossa cultura. Mapeamos o ambiente externo, identificando as ameaças que nos cercam, mas, principalmente, as vastas oportunidades que aguardam nossa iniciativa.</p>
+                <p>O diagnóstico foi claro: a FJM possui uma base sólida de credibilidade, ética e capacidade de entrega. No entanto, para prosperar e cumprir sua missão de forma plena, precisava de uma transformação. Era necessário superar a captação passiva de projetos, a dependência de sistemas não integrados, a falta de clareza nos fluxos internos e a ausência de um plano de desenvolvimento de pessoas.</p>
+                <p>O plano que se segue é a resposta direta a esse diagnóstico. Ele redefine nossa Identidade Organizacional (Missão, Visão e Valores), estabelece uma nova Estrutura Organizacional mais robusta e focada em resultados, e apresenta um Plano de Ação detalhado. Cada iniciativa, cada meta e cada indicador aqui presentes foram desenhados para fechar as lacunas identificadas e alavancar nossas maiores forças.</p>
+                <p>Este não é um documento estático, mas uma bússola viva que guiará nossa Diretoria Executiva, nosso Comitê Gestor e cada um de nossos colaboradores. Ele representa nosso compromisso coletivo com a excelência, a inovação e o impacto social, honrando o legado de Josué Montello ao construir uma fundação ágil, transparente e pronta para o futuro.</p>
+                
+                <div class="mt-12 bg-white p-8 rounded-xl shadow-sm border border-slate-200 not-prose">
+                    <h4 class="text-2xl font-bold text-slate-800 mb-4 not-prose">Mensagem da Diretoria</h4>
+                    <p class="text-lg text-slate-600 not-prose">[Espaço para mensagem oficial da Presidência e/ou Superintendência da Fundação Josué Montello, endossando o plano e convocando a equipe para sua execução.]</p>
+                </div>
+            </section>
+
+            <!-- 2. Grupos de Interesse -->
+            <section id="grupos-de-interesse">
+                <h2>Grupos de Interesse (Stakeholders)</h2>
+                <p>Para o sucesso de sua missão, a FJM deve gerenciar ativamente seu relacionamento com um ecossistema complexo de parceiros e beneficiários. O mapeamento realizado na Oficina de Posicionamento de Mercado identificou três categorias principais de públicos-alvo:</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 not-prose">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3">Público Prioritário</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Hospital Universitário (HUFMA)</li>
+                            <li>Instituições de Ensino Superior</li>
+                            <li>Órgãos Públicos (Municipais, Estaduais e Federais)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3">Público de Maior Impacto</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Professores e Pesquisadores</li>
+                            <li>Profissionais de Saúde</li>
+                            <li>Agências de Fomento (CNPq, CAPES, FAPEMA)</li>
+                            <li>Sociedade em Geral</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3">Público Inexplorado (Foco de Expansão)</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Iniciativa Privada (Inovação, Saúde, ESG)</li>
+                            <li>Prefeituras Municipais</li>
+                            <li>Estudantes (Graduação e Pós)</li>
+                            <li>Meios de Comunicação / Imprensa</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Metodologia -->
+            <section id="metodologia">
+                <h2>Metodologia</h2>
+                <p>O processo de construção deste planejamento foi participativo e analítico, seguindo uma metodologia robusta para garantir que todas as decisões estratégicas fossem baseadas em dados e na inteligência coletiva da organização. As etapas seguiram a seguinte ordem:</p>
+                <ol>
+                    <li>
+                        <strong>Imersão e Diagnóstico (Bottom-up):</strong> Realização de entrevistas individuais com todos os colaboradores e lideranças para capturar percepções diretas sobre gargalos operacionais, sugestões de melhoria e análise de clima (conforme "Lista Unificada de Sugestões").
+                    </li>
+                    <li>
+                        <strong>Análise de Ambiente (SWOT/PESTAL):</strong> Consolidação dos dados da imersão e análise da gestão em uma matriz SWOT (Forças, Fraquezas, Oportunidades, Ameaças) e em um Mapa de Riscos (baseado na metodologia PESTAL) para identificar os fatores internos e externos mais críticos que influenciam a performance da Fundação.
+                    </li>
+                    <li>
+                        <strong>Definição da Identidade Organizacional:</strong> Oficinas com a alta gestão e partes interessadas para revisar e validar a Missão, a Visão de futuro e os Valores que nortearão a nova cultura organizacional da FJM.
+                    </li>
+                    <li>
+                        <strong>Posicionamento de Mercado e Estrutura:</strong> Workshop de posicionamento para definir os públicos-alvo prioritários, mapear novas linhas de serviço e definir a postura de mercado desejada. Como resultado direto, foi desenhada a nova Estrutura Organizacional (Organograma) para suportar essa estratégia.
+                    </li>
+                    <li>
+                        <strong>Formulação Estratégica (BSC):</strong> Definição dos 6 Objetivos Estratégicos (OE) de alto nível, distribuídos nas perspectivas do Balanced Scorecard (Sociedade, Resultados Institucionais, Processos Internos, Pessoas, Tecnologia e Orçamentária) e seu desdobramento em Objetivos Táticos (OT) mensuráveis.
+                    </li>
+                    <li>
+                        <strong>Consolidação do Plano de Ação:</strong> Criação das iniciativas práticas, projetos e ações contínuas necessárias para atingir os Objetivos Táticos, com definição de responsáveis, prazos e conexões estratégicas, culminando neste documento mestre.
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 4. Cronograma de Elaboração -->
+            <section id="cronograma-elaboracao">
+                <h2>Cronograma de Elaboração</h2>
+                <p>O processo de planejamento foi desenvolvido de forma intensiva ao longo de 2025, dividido em três fases principais para garantir a profundidade da análise e a qualidade da formulação estratégica.</p>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 not-prose">
+                    <ul class="timeline relative border-l border-slate-300">
+                        <li class="mb-10 ml-6">
+                            <span class="absolute flex items-center justify-center w-8 h-8 bg-indigo-200 rounded-full -left-4 ring-4 ring-white">
+                                <svg class="w-5 h-5 text-indigo-600" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-11a1 1 0 10-2 0v3.586L7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4a1 1 0 00-1.414-1.414L11 8.586V7z"></path></svg>
+                            </span>
+                            <h4 class="text-xl font-bold text-indigo-600 mb-1 not-prose">Fase 1: Diagnóstico e Imersão (Agosto - Setembro 2025)</h4>
+                            <ul class="list-disc list-inside text-slate-600">
+                                <li>Entrevistas com 100% da equipe.</li>
+                                <li>Coleta de sugestões de melhoria.</li>
+                                <li>Análise de documentos e sistemas atuais.</li>
+                                <li>Elaboração da matriz SWOT e Riscos PESTAL.</li>
+                            </ul>
+                        </li>
+                        <li class="mb-10 ml-6">
+                            <span class="absolute flex items-center justify-center w-8 h-8 bg-indigo-200 rounded-full -left-4 ring-4 ring-white">
+                                <svg class="w-5 h-5 text-indigo-600" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm.5-11.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM10 12a1 1 0 00-1 1v1a1 1 0 002 0v-1a1 1 0 00-1-1z"></path></svg>
+                            </span>
+                            <h4 class="text-xl font-bold text-indigo-600 mb-1 not-prose">Fase 2: Formulação e Estratégia (Setembro - Outubro 2025)</h4>
+                            <ul class="list-disc list-inside text-slate-600">
+                                <li>Realização da Oficina de Posicionamento de Mercado.</li>
+                                <li>Definição da nova Missão, Visão e Valores.</li>
+                                <li>Desenho da nova Estrutura Organizacional (Organograma).</li>
+                                <li>Definição dos Objetivos Estratégicos e Táticos.</li>
+                            </ul>
+                        </li>
+                        <li class="ml-6">
+                            <span class="absolute flex items-center justify-center w-8 h-8 bg-indigo-200 rounded-full -left-4 ring-4 ring-white">
+                                <svg class="w-5 h-5 text-indigo-600" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1.172-8.172a1 1 0 00-1.414 1.414L8.586 12l-1.172 1.172a1 1 0 101.414 1.414L10 13.414l1.172 1.172a1 1 0 101.414-1.414L11.414 12l1.172-1.172a1 1 0 00-1.414-1.414L10 10.586 8.828 9.414z"></path></svg>
+                            </span>
+                            <h4 class="text-xl font-bold text-indigo-600 mb-1 not-prose">Fase 3: Consolidação e Plano de Ação (Outubro 2025)</h4>
+                            <ul class="list-disc list-inside text-slate-600">
+                                <li>Desdobramento dos Objetivos Táticos em Iniciativas e Planos de Ação.</li>
+                                <li>Definição de responsáveis, prazos e KPIs.</li>
+                                <li>Consolidação deste Documento Mestre.</li>
+                                <li>Apresentação e validação junto à Diretoria e Conselhos.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- 5. Estrutura de Execução (Linha do Tempo) -->
+            <section id="estrutura-execucao">
+                <h2>Estrutura de Execução (Roadmap de 3 Meses)</h2>
+                <p>Como parte da Oficina de Posicionamento, foi definido um roadmap de aproximação de 3 meses (12 semanas) focado nos públicos-alvo prioritários para iniciar a execução da nova estratégia comercial e de relacionamento.</p>
+                <div class="table-container rounded-lg border border-slate-200 not-prose">
+                    <table class="w-full text-sm text-left text-slate-500">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                            <tr>
+                                <th class="px-6 py-3">Público-Alvo</th>
+                                <th class="px-6 py-3">Semana 1-2 (Preparação)</th>
+                                <th class="px-6 py-3">Semana 3-4 (Contato Inicial)</th>
+                                <th class="px-6 py-3">Semana 5-8 (Propostas)</th>
+                                <th class="px-6 py-3">Semana 9-12 (Consolidação)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium">Iniciativa Privada</td><td class="px-6 py-4">Mapear empresas (saúde, tec, ESG)</td><td class="px-6 py-4">Contato inicial e envio de portfólio</td><td class="px-6 py-4">Reuniões e propostas de projetos piloto</td><td class="px-6 py-4">Acompanhar execução e resultados</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4 font-medium">Hospital Universitário</td><td class="px-6 py-4">Levantar necessidades prioritárias</td><td class="px-6 py-4">Apresentar portfólio de soluções</td><td class="px-6 py-4">Definir projetos de captação de recursos</td><td class="px-6 py-4">Relatórios de progresso e feedback</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium">Órgãos Públicos</td><td class="px-6 py-4">Identificar órgãos estratégicos</td><td class="px-6 py-4">Enviar relatórios e cases de sucesso</td><td class="px-6 py-4">Reuniões presenciais/virtuais</td><td class="px-6 py-4">Consolidar parcerias</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4 font-medium">Agências de Fomento</td><td class="px-6 py-4">Levantar editais e oportunidades</td><td class="px-6 py-4">Envio de apresentações institucionais</td><td class="px-6 py-4">Preparar submissão de propostas piloto</td><td class="px-6 py-4">Acompanhar resultados</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium">Professores/Pesquisadores</td><td class="px-6 py-4">Identificar pesquisadores estratégicos</td><td class="px-6 py-4">Reuniões individuais de alinhamento</td><td class="px-6 py-4">Apoio em submissão de propostas</td><td class="px-6 py-4">Feedback e consolidação</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 6. Diagnóstico Organizacional -->
+            <section id="diagnostico">
+                <h2>Diagnóstico Organizacional</h2>
+                <p>A análise do ambiente competitivo é uma etapa fundamental do planejamento. Um diagnóstico superficial leva a estratégias inapropriadas. Utilizando o feedback dos colaboradores e a análise da gestão, foi possível identificar os pontos centrais que definem a situação atual da FJM, servindo como base para todas as decisões estratégicas deste plano.</p>
+                <p>As fraquezas identificadas, como a "captação passiva", a "ausência de rituais de gestão" e a "falta de integração de sistemas", foram as principais motivadoras para a reestruturação dos processos e a criação de novas áreas. As forças, como a "gestão eficiente" e a "cultura ética", são os pilares que sustentarão essa transformação.</p>
+                <p>As oportunidades, como "projetos de IA" e "novas linhas de capacitação", definiram nosso novo foco de mercado, enquanto as ameaças, como a "dependência de um único parceiro" e "barreiras políticas", reforçaram a urgência da diversificação e da profissionalização da prospecção.</p>
+            </section>
+
+            <!-- 7. Análise de Ambiente (SWOT) -->
+            <section id="analise-ambiente">
+                <h2>Análise de Ambiente (SWOT)</h2>
+                <p>A seguir, apresentamos um resumo dos fatores internos e externos mais críticos identificados durante o diagnóstico, com base na pontuação de prioridade (Importância x Intensidade/Urgência).</p>
+                
+                <h3>Análise do Ambiente Interno</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-green-200">
+                        <h4 class="text-xl font-bold text-green-700 mb-3">Top 5 Forças</h4>
+                        <ol class="list-decimal list-inside text-slate-700 space-y-2">
+                            <li>Gestão de projetos com processos dinâmicos e entrega eficiente (100)</li>
+                            <li>Transparência na execução e prestação de contas (80)</li>
+                            <li>Agilidade, clareza e compromisso com a entrega (80)</li>
+                            <li>Forte cultura ética nas relações e decisões (80)</li>
+                            <li>Integração interna entre setores na execução (64)</li>
+                        </ol>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-red-200">
+                        <h4 class="text-xl font-bold text-red-700 mb-3">Top 5 Fraquezas</h4>
+                        <ol class="list-decimal list-inside text-slate-700 space-y-2">
+                            <li>Participação tardia da equipe de projetos nas etapas de captação (100)</li>
+                            <li>Inexistência de onboarding estruturado para novos projetos (100)</li>
+                            <li>Atividade de captação de projetos passiva e lenta (100)</li>
+                            <li>Ausência de criação de novos projetos (100)</li>
+                            <li>Fundação atende pouco ou não atende empresas privadas (100)</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <h3 class="mt-10">Análise do Ambiente Externo</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-blue-200">
+                        <h4 class="text-xl font-bold text-blue-700 mb-3">Top 5 Oportunidades</h4>
+                        <ol class="list-decimal list-inside text-slate-700 space-y-2">
+                            <li>Revitalização da bacia do rio Itapecuru (125)</li>
+                            <li>Projetos de inteligência, inovação e uso de IA (60)</li>
+                            <li>Acesso a editais e políticas públicas de transformação digital (60)</li>
+                            <li>Criação de comitê gestor para gestão de resultados (50)</li>
+                            <li>Exploração do mercado de produção de gás (48)</li>
+                        </ol>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-amber-200">
+                        <h4 class="text-xl font-bold text-amber-700 mb-3">Top 5 Ameaças</h4>
+                        <ol class="list-decimal list-inside text-slate-700 space-y-2">
+                            <li>Ausência de onboarding institucional para colaboradores externos (125)</li>
+                            <li>Apadrinhamento político (risco de bloqueios não técnicos) (100)</li>
+                            <li>Relação atual com a UFMA (eventuais entraves podem comprometer parcerias) (100)</li>
+                            <li>Barreira de entrada em gestores públicos (barreiras políticas) (60)</li>
+                            <li>Situação econômica do país e do mercado (48)</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. Mapa de Risco -->
+            <section id="mapa-risco">
+                <h2>Mapa de Risco (PESTAL)</h2>
+                <p>O diagnóstico PESTAL identificou os 10 principais riscos institucionais, classificados pela metodologia GUT (Gravidade, Urgência, Tendência). O Plano de Ação deste documento endereça diretamente os riscos mais críticos.</p>
+                <div class="table-container rounded-lg border border-slate-200 not-prose">
+                    <table class="w-full text-sm text-left text-slate-500">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                            <tr>
+                                <th class="px-6 py-3">Ordem</th>
+                                <th class="px-6 py-3">Categoria (PESTAL)</th>
+                                <th class="px-6 py-3">Descrição do Risco</th>
+                                <th class="px-6 py-3">GUT</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">1</td><td class="px-6 py-4 font-medium">Sociocultural</td><td class="px-6 py-4">Penalidades legais e danos à saúde dos colaboradores por descumprimento das normas de saúde mental.</td><td class="px-6 py-4">100</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">2</td><td class="px-6 py-4 font-medium">Tecnológico</td><td class="px-6 py-4">Vazamento de informações e riscos de segurança pela ausência de controle no compartilhamento de dados.</td><td class="px-6 py-4">100</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">3</td><td class="px-6 py-4 font-medium">Legal</td><td class="px-6 py-4">Sanções legais e danos à reputação pela não conformidade com a LGPD.</td><td class="px-6 py-4">100</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">4</td><td class="px-6 py-4 font-medium">Político</td><td class="px-6 py-4">Vulnerabilidade Sucessória (Risco de centralização de conhecimento crítico).</td><td class="px-6 py-4">100</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">5</td><td class="px-6 py-4 font-medium">Político</td><td class="px-6 py-4">Risco de descontinuidade de parcerias institucionais (mudança na Reitoria da Universidade).</td><td class="px-6 py-4">80</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">6</td><td class="px-6 py-4 font-medium">Econômico</td><td class="px-6 py-4">Comprometimento das operações por uma possível perda do credenciamento junto à UFMA.</td><td class="px-6 py-4">80</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">7</td><td class="px-6 py-4 font-medium">Econômico</td><td class="px-6 py-4">Aumento de custos operacionais pelo não reconhecimento da imunidade tributária.</td><td class="px-6 py-4">64</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">8</td><td class="px-6 py-4 font-medium">Tecnológico</td><td class="px-6 py-4">Perda de documentos e falhas no controle de processos pela ausência de um sistema de protocolo.</td><td class="px-6 py-4">60</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">9</td><td class="px-6 py-4 font-medium">Político</td><td class="px-6 py-4">Risco financeiro devido à forte dependência de recursos públicos.</td><td class="px-6 py-4">32</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">10</td><td class="px-6 py-4 font-medium">Tecnológico</td><td class="px-6 py-4">Falhas operacionais e perda de dados pela utilização de sistemas não integrados.</td><td class="px-6 py-4">27</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 9. Identidade Organizacional -->
+            <section id="identidade">
+                <h2>Identidade Organizacional</h2>
+                <p>A redefinição da Missão, Visão e Valores é o alicerce de toda a estratégia. Ela formaliza nossa razão de existir (Missão), nosso destino desejado (Visão) e os princípios inegociáveis que guiarão nossa jornada (Valores).</p>
+                
+                <h3>Declaração de Missão, Visão e Valores</h3>
+                
+                <!-- Missão -->
+                <div class="my-8">
+                    <h4 class="text-2xl font-bold text-slate-800 mb-4 not-prose">Missão</h4>
+                    <blockquote class="border-l-4 border-indigo-500 pl-6 text-2xl font-medium text-slate-700 italic not-prose">
+                        "Viabilizar e executar projetos públicos e privados nas áreas de ensino, pesquisa, assistência à saúde, inovação e desenvolvimento social, com ética, eficiência e integração, transformando a realidade e fortalecendo o desenvolvimento do País."
+                    </blockquote>
+                </div>
+                
+                <!-- Visão -->
+                <div class="my-8">
+                    <h4 class="text-2xl font-bold text-slate-800 mb-4 not-prose">Visão 2026</h4>
+                    <blockquote class="border-l-4 border-indigo-500 pl-6 text-2xl font-medium text-slate-700 italic not-prose">
+                        "Ser referência regional na gestão de projetos de interesse público, reconhecida pela excelência, inovação e impacto social, em parceria com instituições públicas e privadas."
+                    </blockquote>
+                </div>
+
+                <!-- Valores -->
+                <div class="my-8">
+                    <h4 class="text-2xl font-bold text-slate-800 mb-6 not-prose">Valores</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 not-prose">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h5 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Ética e Integridade</h5>
+                            <p class="text-slate-600">Agimos com honestidade, retidão e transparência em todas as decisões e relações, guiados por princípios morais inegociáveis.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h5 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Colaboração</h5>
+                            <p class="text-slate-600">Trabalhamos de forma integrada, promovendo sinergia entre setores e construindo soluções conjuntas com nossos parceiros e beneficiários.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h5 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Respeito e Empatia</h5>
+                            <p class="text-slate-600">Valorizamos cada pessoa, suas ideias, tempo e contribuição, promovendo relações humanas acolhedoras, justas e inclusivas.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h5 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Agilidade e Eficiência</h5>
+                            <p class="text-slate-600">Superamos a burocracia com organização e inteligência, entregando soluções céleres e de alta qualidade.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 10. Organograma -->
+            <section id="organograma">
+                <h2>Proposta de Novo Organograma</h2>
+                <p>Para suportar a nova estratégia e os eixos de atuação, a estrutura organizacional foi revisada. O novo organograma formaliza o Comitê Gestor como instância de governança e cria três novas frentes de atuação sob a Gerência de Desenvolvimento: Prospecção e Negócios, Hub de Inovação e Projetos Sociais. Ele também fortalece áreas críticas como a Gestão Estratégica de Pessoas.</p>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 not-prose">
+                    <img src="ORGANOGRAMA FJM.jpg" alt="Novo organograma da Fundação Josué Montello" class="w-full h-auto rounded-lg">
+                </div>
+            </section>
+
+            <!-- 11. Estratégias Planejadas -->
+            <section id="estrategias-planejadas">
+                <h2>Estratégias Planejadas 2026-2030</h2>
+                <p>Alinhada às melhores práticas do terceiro setor e inspirada em modelos de sucesso como o da FAPESQ, a Fundação Josué Montello norteará sua atuação por seis eixos estratégicos centrais. Nossos objetivos e iniciativas estão distribuídos dentro destes eixos para garantir uma atuação completa e sinérgica.</p>
+
+                <h3>Fomento à Pesquisa e Desenvolvimento</h3>
+                <p>Para a FJM, este eixo se traduz na **excelência da gestão e viabilização** de projetos de pesquisa, ensino e extensão. Atuamos como o braço de gestão ágil e ético que permite a pesquisadores, Instituições de Ensino Superior (IES) e Hospitais Universitários (como o HUFMA) focarem em sua atividade-fim, garantindo a correta aplicação de recursos e a prestação de contas. Nossas ações visam fortalecer essa parceria, oferecendo suporte desde a concepção até a finalização dos projetos.</p>
+
+                <h3>Empreendedorismo Inovador</h3>
+                <p>Este eixo representa a nova fronteira de atuação da FJM. Respondendo às oportunidades de mercado, estamos estruturando o **Hub de Inovação** e explorando ativamente **Projetos de Inteligência Artificial (IA)**. O objetivo é posicionar a Fundação como um catalisador de inovação, conectando pesquisadores, o setor privado e o setor público para criar soluções tecnológicas e novos serviços que gerem valor para a sociedade e sustentabilidade para a Fundação.</p>
+                
+                <h3>Políticas Educacionais e Tecnológicas do Estado</h3>
+                <p>A FJM se posiciona como uma parceira estratégica de órgãos públicos municipais, estaduais e federais. Este eixo se materializa na nossa capacidade de **gerir projetos de políticas públicas** com eficiência e transparência. Além disso, estruturamos novas linhas de serviço, como a **oferta de capacitações técnicas** (ex: em atenção primária à saúde) e a **consultoria em gestão para outras fundações**, compartilhando nosso know-how e apoiando o desenvolvimento tecnológico e educacional do Estado.</p>
+
+                <h3>Desenvolvimento Regional Sustentável</h3>
+                <p>Este eixo está no cerne da nossa missão de impacto social. Através da nova frente de **Projetos Sociais**, atuaremos ativamente no desenvolvimento de iniciativas de fomento à cultura, esporte, lazer e **incentivo à economia local e ao empreendedorismo** nos territórios de atuação da Fundação. O objetivo é ir além da gestão de projetos e ser um agente ativo de transformação social e desenvolvimento sustentável.</p>
+
+                <h3>Cooperação Internacional</h3>
+                <p>Embora a cooperação internacional não seja um eixo primário neste ciclo estratégico inicial (2026), a FJM estabelece as bases fundamentais para futuras parcerias. O fortalecimento da **Assessoria de Comunicação**, a estruturação da área de **Prospecção de Negócios** e a criação do **Hub de Inovação** são passos essenciais que, após consolidados, permitirão à Fundação buscar ativamente parcerias e editais internacionais, alinhando-se gradualmente às práticas de FAPs e fundações de âmbito global.</p>
+
+                <h3>Gestão Institucional</h3>
+                <p>Este é o alicerce que sustenta todos os outros eixos. A "Gestão Institucional" engloba todas as nossas perspectivas internas: **Processos, Pessoas, Tecnologia e Orçamentária**. As estratégias deste eixo visam a modernização radical da nossa operação: implementar o sistema SEI!, integrar sistemas (financeiro, RH), profissionalizar a gestão de pessoas com um Plano de Cargos e Salários, garantir uma infraestrutura tecnológica estável e assegurar a sustentabilidade financeira através da diversificação de receitas e da gestão profissional do superávit.</p>
+            </section>
+
+            <!-- 12. Objetivos Estratégicos -->
+            <section id="objetivos-estrategicos">
+                <h2>Objetivos Estratégicos (2026-2030)</h2>
+                <p>Nossas estratégias são desdobradas em seis perspectivas principais, que definem os resultados que buscamos alcançar em cada dimensão da nossa organização.</p>
+                
+                <div class="space-y-6 not-prose">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">1. Perspectiva: Contribuição para a Sociedade</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Ampliar o impacto sociocultural da Fundação a nível regional.</li>
+                            <li>Fortalecer a imagem da fundação em gerenciamento de projetos e como agente de transformação social.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">2. Perspectiva: Resultados Institucionais</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Expandir o número de projetos executados, apoiados e viabilizados em parceria com o setor privado.</li>
+                            <li>Fortalecer o relacionamento com órgãos e empresas para captação de recursos.</li>
+                            <li>Apresentar um novo posicionamento da fundação ao mercado.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">3. Perspectiva: Processos Internos</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Garantir a atualização e aplicação dos fluxos internos com tecnologia e inovação.</li>
+                            <li>Garantir rastreabilidade, transparência e controle durante toda execução dos serviços.</li>
+                            <li>Promover a melhoria da governança, da gestão estratégica e a integração, comunicação e a sinergia da fundação.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">4. Perspectiva: Pessoas</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Fortalecer a cultura da fundação promovendo a colaboração e alinhamento intersetorial desde a concepção do projeto.</li>
+                            <li>Consolidar a gestão de pessoas com programas de integração, onboarding, capacitação continuada e ações de humanização.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">5. Perspectiva: Tecnologia</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Promover a melhoria contínua e integração dos sistemas de informações e infraestrutura, a fim de proporcionar excelência dos serviços prestados, garantir segurança da informação e integridade dos dados.</li>
+                        </ul>
+                    </div>
+                     <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-3 not-prose">6. Perspectiva: Orçamentária</h4>
+                        <ul class="list-disc list-inside text-slate-700 space-y-1">
+                            <li>Assegurar a sustentabilidade financeira implementando iniciativas alinhadas às premissas do planejamento estratégico.</li>
+                            <li>Ampliar as fontes de receita para fundação.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 13. Metas e Indicadores (KPIs) -->
+            <section id="metas-kpis">
+                <h2>Metas e Indicadores (KPIs)</h2>
+                <p>Para medir o sucesso do plano, cada Objetivo Tático (OT) está associado a metas claras e Indicadores-Chave de Desempenho (KPIs). Estes indicadores serão monitorados mensalmente pelo Comitê Gestor.</p>
+                <div class="table-container rounded-lg border border-slate-200 not-prose">
+                     <table class="w-full text-sm text-left text-slate-500">
+                        <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                            <tr>
+                                <th class="px-6 py-3">Perspectiva</th>
+                                <th class="px-6 py-3">Objetivo Tático (OT)</th>
+                                <th class="px-6 py-3">Meta (O que é sucesso?)</th>
+                                <th class="px-6 py-3">Indicador-Chave (KPI)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium" rowspan="2">Sociedade</td><td class="px-6 py-4">OT 1.1: Reestruturar identidade visual em 6 meses.</td><td class="px-6 py-4">Novo site, domínio e marca 100% implementados.</td><td class="px-6 py-4">% de materiais atualizados; Tráfego do site.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">OT 1.2: Lançar 2 projetos de impacto comunitário em 1 ano.</td><td class="px-6 py-4">2 eventos/projetos realizados (ex: 30 anos).</td><td class="px-6 py-4">Nº de participantes; Nº de parceiros envolvidos.</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4 font-medium" rowspan="2">Resultados Institucionais</td><td class="px-6 py-4">OT 2.1: Estruturar prospecção ativa em 6 meses.</td><td class="px-6 py-4">Novos setores (Prospecção, Hub, Sociais) implantados; 5 novas propostas qualificadas.</td><td class="px-6 py-4">Nº de propostas enviadas ao setor privado.</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">OT 2.2: Implementar 3 novas linhas de serviço em 18 meses.</td><td class="px-6 py-4">Portfólios de Capacitação, Projetos de IA e Consultoria Privada estruturados.</td><td class="px-6 py-4">Receita (R$) gerada por novas linhas de serviço.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium" rowspan="2">Processos Internos</td><td class="px-6 py-4">OT 3.1: Implantar o SEI! em 12 meses.</td><td class="px-6 py-4">100% dos novos processos tramitando via SEI!.</td><td class="px-6 py-4">Tempo médio de tramitação de processo; Redução de % no uso de papel.</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">OT 3.2: Redesenhar 5 processos-chave em 6 meses.</td><td class="px-6 py-4">Processos de Admissão, Compras, etc., revisados e POPs validados.</td><td class="px-6 py-4">Tempo de ciclo do processo (ex: admissão).</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4 font-medium" rowspan="2">Pessoas</td><td class="px-6 py-4">OT 4.1: Implementar PCCS e capacitação em 18 meses.</td><td class="px-6 py-4">PCCS 100% implementado; 3 treinamentos realizados no Ano 1.</td><td class="px-6 py-4">Índice de satisfação (Pesquisa de Clima); Horas de treinamento/colab.</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">OT 4.2: Reduzir desalinhamento intersetorial.</td><td class="px-6 py-4">100% dos novos projetos com kick-off incluindo áreas de apoio (Jurídico, RH, Com).</td><td class="px-6 py-4">Nota de "Comunicação Intersetorial" (Pesquisa de Clima).</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4 font-medium" rowspan="2">Tecnologia</td><td class="px-6 py-4">OT 5.1: Reduzir retrabalho com integração de sistemas.</td><td class="px-6 py-4">Integração (RH/Financeiro) e Ponto Digital implementados.</td><td class="px-6 py-4">% de redução de tarefas manuais (digitação).</td></tr>
+                            <tr class="bg-white border-b"><td class="px-6 py-4">OT 5.2: Garantir 99% de disponibilidade da rede em 6 meses.</td><td class="px-6 py-4">Novo link de internet/redundância contratado e estável.</td><td class="px-6 py-4">Uptime da conexão de rede (%).</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4 font-medium" rowspan="2">Orçamentária</td><td class="px-6 py-4">OT 6.1: Aumentar receita do setor privado em 20% (Ano 1).</td><td class="px-6 py-4">Atingir meta de captação com novos clientes privados.</td><td class="px-6 py-4">Receita (R$) vinda do setor privado.</td></tr>
+                            <tr class="bg-slate-50 border-b"><td class="px-6 py-4">OT 6.2: Estruturar política de gestão do superávit em 12 meses.</td><td class="px-6 py-4">Política de reinvestimento e gestão de reservas aprovada pelo Conselho.</td><td class="px-6 py-4">Rentabilidade do patrimônio (%).</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 14. Plano de Ação (Iniciativas) -->
+            <section id="plano-de-acao" class="not-prose">
+                <h2 class="prose">Plano de Ação (Iniciativas)</h2>
+                <p class="prose">A seguir, são detalhadas as iniciativas, projetos e ações contínuas que serão executadas para alcançar os objetivos táticos e estratégicos. Este é o desdobramento operacional do planejamento, conectando a estratégia ao dia a dia da Fundação.</p>
+                
+                <!-- Tabela Perspectiva 1 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P1) Perspectiva: Sociedade</h3>
+                    <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                            <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="1">(OE 1.1) Ampliar o impacto sociocultural da Fundação.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="1">(OT 1.2) Lançar projetos de alto impacto.</td>
+                                    <td class="px-6 py-4">Promover eventos comunitários com parceiros estratégicos em promoção dos 30 anos de fundação.</td>
+                                    <td class="px-6 py-4">Ger. Projetos Sociais</td>
+                                    <td class="px-6 py-4">Ass. Comunicação</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="3">(OE 1.2) Fortalecer a imagem da fundação.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="3">(OT 1.1) Reestruturar a identidade visual e a comunicação.</td>
+                                    <td class="px-6 py-4">Rebranding da Marca FJM (aproveitando o marco de 30 anos).</td>
+                                    <td class="px-6 py-4">Ass. Comunicação</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Atualização de site, de imagem visual com nova marca, alterando dominio para .com.br.</td>
+                                    <td class="px-6 py-4">Ass. Comunicação</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">90 dias</td>
+                                </tr>
+                                 <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Estruturação do setor de comunicação de forma efetiva, com levantamento de necessidade de contratação.</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">120 dias</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabela Perspectiva 2 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P2) Perspectiva: Resultados Institucionais</h3>
+                    <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                            <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="4">(OE 2.2) Fortalecer captação de recursos.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="4">(OT 2.1) Estruturar prospecção ativa.</td>
+                                    <td class="px-6 py-4">Estruturar e implantar os setores de Prospecção e Negócios, Projetos Sociais e Hub de Inovação.</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">120 dias</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Contratar profissional especializado em captação de recursos/mercado.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">90 dias</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Estruturar processo de captação de emendas parlamentares junto ao setor de prospecção e negócios.</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">Prospecção e Negócios</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Definição e finalidade do Terreno disponível para criação de empreendimento estratégico.</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">Conselho Curador</td>
+                                    <td class="px-6 py-4">18 meses</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="4">(OE 2.1 / 2.3) Expandir projetos (setor privado) e novo posicionamento.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="4">(OT 2.2) Implementar 3 novas linhas de serviço.</td>
+                                    <td class="px-6 py-4">Estruturar a oferta de projetos especializados para empresas privadas.</td>
+                                    <td class="px-6 py-4">Prospecção e Negócios</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Desenvolver modelo de negócio para oferta de Capacitações e Treinamentos para outras fundações.</td>
+                                    <td class="px-6 py-4">Prospecção e Negócios</td>
+                                    <td class="px-6 py-4">Ger. Desenv. Institucional</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Desenvolver modelo de negócio para oferta de Capacitação técnica em atenção primária.</td>
+                                    <td class="px-6 py-4">Prospecção e Negócios</td>
+                                    <td class="px-6 py-4">Ger. Desenv. Institucional</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Elaborar e iniciar Projetos de inteligência, inovação e uso de IA.</td>
+                                    <td class="px-6 py-4">Hub de Inovação</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top">(OE 1.1) Ampliar o impacto sociocultural.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top">(OT 1.2) Lançar projetos de alto impacto.</td>
+                                    <td class="px-6 py-4">Elaborar projetos de incentivo à economia local, cultura e empreendedorismo.</td>
+                                    <td class="px-6 py-4">Projetos Sociais</td>
+                                    <td class="px-6 py-4">Ass. Comunicação</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabela Perspectiva 3 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P3) Perspectiva: Processos Internos</h3>
+                     <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                            <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                           <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top">(OE 3.2) Garantir rastreabilidade e controle.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top">(OT 3.1) Implantar o SEI! em 12 meses.</td>
+                                    <td class="px-6 py-4">Contratação do sistema SEI! para reduzir a necessidade de digitalização e ter rastreio de todos os documentos.</td>
+                                    <td class="px-6 py-4">Superintendência</td>
+                                    <td class="px-6 py-4">TI, Jurídico</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="3">(OE 3.3) Promover melhoria da governança e integração.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="3">(OT 3.2) Redesenhar processos-chave em 6 meses.</td>
+                                    <td class="px-6 py-4">Implementar o Comitê Gestor com reuniões periódicas de acompanhamento.</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">Comitê Gestor</td>
+                                    <td class="px-6 py-4">30 dias</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Centralizar no setor correto e revisar processo de admissão de pessoal.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Gestão de Projetos</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Validar o Mapeamento de Rotinas para todos os cargos, mitigando risco sucessório.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Todas as Gerências</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabela Perspectiva 4 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P4) Perspectiva: Pessoas</h3>
+                    <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                             <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                           <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="3">(OE 4.2) Consolidar a gestão de pessoas.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="3">(OT 4.1) Implementar PCCS, capacitação e humanização.</td>
+                                    <td class="px-6 py-4">Implementar o novo plano de carreira, cargos e salários.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">18 meses</td>
+                                </tr>
+                                 <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Criar e executar o Programa de Capacitação Contínua.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Todas as Gerências</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Aplicar normas de saúde mental e promover campanhas de respeito.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Todas as Gerências</td>
+                                    <td class="px-6 py-4">Contínuo</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="2">(OE 4.1) Fortalecer cultura e colaboração.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="2">(OT 4.2) Reduzir desalinhamento intersetorial.</td>
+                                    <td class="px-6 py-4">Estruturar e implementar o programa de Onboarding para novos colaboradores.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Comunicação</td>
+                                    <td class="px-6 py-4">90 dias</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4">Implantar reunião mensal objetiva de alinhamento geral dos setores.</td>
+                                    <td class="px-6 py-4">Superintendência</td>
+                                    <td class="px-6 py-4">Comitê Gestor</td>
+                                    <td class="px-6 py-4">60 dias</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabela Perspectiva 5 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P5) Perspectiva: Tecnologia</h3>
+                    <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                             <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                           <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top" rowspan="5">(OE 5.1) Promover a melhoria contínua e integração dos sistemas e infraestrutura.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top">(OT 3.1) Implantar o SEI!.</td>
+                                    <td class="px-6 py-4">Implantação do sistema SEI! e treinamento de equipes para uso de assinatura digital descentralizada.</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">Superintendência</td>
+                                    <td class="px-6 py-4">18 meses</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="2">(OT 5.1) Reduzir retrabalho com integração de sistemas.</td>
+                                    <td class="px-6 py-4">Realizar projeto de integração dos sistemas Financeiro, Contábil e RH (Rubi).</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">Gestão Contábil</td>
+                                    <td class="px-6 py-4">24 meses</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Modernizar o sistema de RH (Rubi) com novos módulos e adotar ponto digital.</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top" rowspan="2">(OT 5.2) Garantir 99% de disponibilidade da infraestrutura de rede.</td>
+                                    <td class="px-6 py-4">Avaliar e contratar um novo provedor de internet ou link de redundância.</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">Ger. Operações</td>
+                                    <td class="px-6 py-4">180 dias</td>
+                                </tr>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4">Otimizar a gestão dos e-mails institucionais com contas personalizadas por colaborador.</td>
+                                    <td class="px-6 py-4">Núcleo de TI</td>
+                                    <td class="px-6 py-4">GEPES</td>
+                                    <td class="px-6 py-4">90 dias</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabela Perspectiva 6 -->
+                <div class="mb-12">
+                    <h3 class="prose">(P6) Perspectiva: Orçamentária</h3>
+                    <div class="table-container rounded-lg border border-slate-200">
+                        <table class="w-full text-sm text-left text-slate-500">
+                             <thead class="text-xs text-slate-700 uppercase bg-slate-50">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Estratégico</th>
+                                    <th scope="col" class="px-6 py-3 w-1/6">Objetivo Tático</th>
+                                    <th scope="col" class="px-6 py-3 w-2/6">Iniciativa/Ação Prática</th>
+                                    <th scope="col" class="px-6 py-3">Responsável</th>
+                                    <th scope="col" class="px-6 py-3">Apoio</th>
+                                    <th scope="col" class="px-6 py-3">Prazo</th>
+                                </tr>
+                            </thead>
+                           <tbody>
+                                <tr class="bg-white border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top">(OE 6.2) Ampliar as fontes de receita.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top">(OT 6.1) Aumentar receita do setor privado em 20% (Ano 1).</td>
+                                    <td class="px-6 py-4">Execução das ações de Prospecção e Negócios (detalhadas na Perspectiva 2).</td>
+                                    <td class="px-6 py-4">Prospecção e Negócios</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">Contínuo</td>
+                                </tr>
+                                <tr class="bg-slate-50 border-b">
+                                    <td class="px-6 py-4 font-semibold text-indigo-700 align-top">(OE 6.1) Assegurar a sustentabilidade financeira.</td>
+                                    <td class="px-6 py-4 font-medium text-slate-800 align-top">(OT 6.2) Estruturar política de gestão do superávit em 12 meses.</td>
+                                    <td class="px-6 py-4">Profissionalização da gestão do superávit financeiro (política de reinvestimento).</td>
+                                    <td class="px-6 py-4">Gestão Contábil</td>
+                                    <td class="px-6 py-4">Diretoria Executiva</td>
+                                    <td class="px-6 py-4">12 meses</td>
+                                </tr>
+                           </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 15. Orçamento -->
+            <section id="orcamento">
+                <h2>Orçamento</h2>
+                <p>A execução deste Planejamento Estratégico está condicionada à alocação de recursos financeiros e humanos. A Diretoria Executiva, em conjunto com a Gestão Contábil e Financeira, deverá elaborar um orçamento detalhado, a ser submetido à aprovação do Conselho Curador, que contemple as necessidades de investimento para as iniciativas prioritárias.</p>
+                <p>As principais frentes de investimento necessárias para o sucesso deste plano incluem, mas não se limitam a:</p>
+                <ul>
+                    <li><strong>Tecnologia:</strong> Custo de contratação, implantação e treinamento do Sistema Eletrônico de Informações (SEI!); custos de integração de sistemas (ou aquisição de ERP); e melhoria da infraestrutura de rede (novo link de internet).</li>
+                    <li><strong>Pessoas:</strong> Custos associados à implementação do novo Plano de Cargos e Salários; orçamento para o Programa de Capacitação Contínua; e custos de contratação para as novas posições estratégicas (Prospecção de Negócios, Comunicação, Hub de Inovação).</li>
+                    <li><strong>Comunicação e Marketing:</strong> Orçamento para o projeto de Rebranding (criação da nova identidade visual) e atualização do site e materiais institucionais.</li>
+                </ul>
+            </section>
+
+            <!-- 16. Plano de Comunicação -->
+            <section id="plano-comunicacao">
+                <h2>Plano de Comunicação</h2>
+                <p>A implementação bem-sucedida do planejamento depende de um esforço de comunicação coordenado para garantir o alinhamento e o engajamento de todos os grupos de interesse.</p>
+                
+                <h3>Público Interno (Colaboradores e Liderança)</h3>
+                <ul>
+                    <li><strong>Reunião de Kick-Off:</strong> Evento de lançamento oficial do plano para toda a Fundação, apresentando a nova identidade (MVV) e os objetivos estratégicos.</li>
+                    <li><strong>Reuniões Mensais de Alinhamento:</strong> Comunicação transparente dos avanços do Comitê Gestor para todas as equipes.</li>
+                    <li><strong>Programa de Onboarding:</strong> Integração de novos colaboradores já imersos na nova cultura e estratégia.</li>
+                    <li><strong>Capacitações:</strong> Treinamentos sobre as novas ferramentas (SEI!) e processos (POPs).</li>
+                </ul>
+
+                <h3>Público Externo (Parceiros Estratégicos)</h3>
+                <ul>
+                    <li><strong>Reuniões de Reposicionamento:</strong> Agendamento de reuniões estratégicas com parceiros-chave (HUFMA, IES, Órgãos Públicos) para apresentar a nova visão e o portfólio de serviços ampliado.</li>
+                    <li><strong>Novo Site Institucional (.com.br):</strong> Lançamento do novo portal como principal ferramenta de comunicação e posicionamento.</li>
+                    <li><strong>Press Kit Profissional:</strong> Criação de material de alta qualidade para imprensa e parceiros.</li>
+                </ul>
+
+                <h3>Público Externo (Sociedade em Geral)</h3>
+                <ul>
+                    <li><strong>Campanha de Rebranding (30 anos):</strong> Divulgação da nova marca, associando-a aos 30 anos da Fundação e ao novo ciclo de inovação e impacto.</li>
+                    <li><strong>Eventos Comunitários:</strong> Ações de impacto social (cultura, esporte) que demonstrem a missão na prática.</li>
+                    <li><strong>Relatório Anual de Atividades:</strong> (A ser retomado após o primeiro ano do ciclo) Publicação com foco claro no impacto social e nos resultados alcançados pelo plano.</li>
+                </ul>
+            </section>
+
+            <!-- 17. Implementação, Monitoramento e Avaliação -->
+            <section id="monitoramento">
+                <h2>Implementação, Monitoramento e Avaliação</h2>
+                <p>A etapa de implementação é a mais crítica. Para garantir que o plano se torne realidade, será adotada uma agenda de governança (cerimônias e rituais de gestão) para criar um ritmo constante de acompanhamento, prestação de contas e tomada de decisão.</p>
+                <div class="space-y-6 not-prose">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Reunião Mensal do Comitê Gestor</h4>
+                        <p class="text-slate-600"><strong>Frequência:</strong> Mensal.<br><strong>Participantes:</strong> Diretoria Executiva, Gerências e Assessorias.<br><strong>Objetivo:</strong> Fórum principal para revisar os KPIs e o andamento das iniciativas estratégicas (Plano de Ação). Responsável por tomar decisões, remover impedimentos e garantir o alinhamento intersetorial.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Revisão Trimestral de Estratégia (QBR)</h4>
+                        <p class="text-slate-600"><strong>Frequência:</strong> Trimestral.<br><strong>Participantes:</strong> Comitê Gestor.<br><strong>Objetivo:</strong> Análise aprofundada dos resultados do trimestre, comparando com as metas. Fórum para discutir aprendizados, validar hipóteses e ajustar as prioridades táticas para os próximos 90 dias.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Reunião Mensal de Alinhamento Geral</h4>
+                        <p class="text-slate-600"><strong>Frequência:</strong> Mensal (após o Comitê Gestor).<br><strong>Participantes:</strong> Todos os Colaboradores.<br><strong>Objetivo:</strong> Comunicar de forma transparente os avanços do planejamento, celebrar conquistas e garantir que todos estejam na mesma página.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-xl font-bold text-indigo-600 mb-2 not-prose">Check-ins Semanais (Operacional)</h4>
+                        <p class="text-slate-600"><strong>Frequência:</strong> Semanal.<br><strong>Participantes:</strong> Dentro de cada gerência (ex: GEPES, NTI, Contábil).<br><strong>Objetivo:</strong> Acompanhamento das tarefas e ações de curto prazo, identificação e resolução de impedimentos imediatos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 18. Mapa Estratégico -->
+            <section id="mapa-estrategico-final">
+                <h2>Mapa Estratégico</h2>
+                <p>O Mapa Estratégico consolida visualmente a lógica de causa e efeito do nosso plano. Ele demonstra como os investimentos nas perspectivas de base (Orçamentária, Pessoas e Tecnologia) permitem a excelência nos Processos Internos, que, por sua vez, entregam os Resultados Institucionais esperados e cumprem nossa missão de Contribuição para a Sociedade.</p>
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200 not-prose">
+                    
+                    <!-- Perspectiva da Sociedade (Topo) -->
+                    <div class="text-center p-4 bg-indigo-600 text-white rounded-lg shadow-lg mb-4">
+                        <h4 class="text-xl font-bold not-prose">VISÃO: Ser Referência Regional com Impacto Social</h4>
+                        <h5 class="text-lg font-semibold mt-2 not-prose">PERSPECTIVA: SOCIEDADE</h5>
+                        <p class="mt-2 text-indigo-100">Ampliar impacto sociocultural • Fortalecer imagem</p>
+                    </div>
+                    
+                    <div class="flex justify-center my-2">
+                        <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </div>
+
+                    <!-- Perspectiva de Resultados Institucionais -->
+                    <div class="text-center p-4 bg-blue-100 text-blue-800 rounded-lg shadow-md mb-4">
+                        <h5 class="text-lg font-semibold not-prose">PERSPECTIVA: RESULTADOS INSTITUCIONAIS</h5>
+                        <p class="mt-2">Expandir projetos (Setor Privado) • Fortalecer captação de recursos • Novo posicionamento</p>
+                    </div>
+                    
+                    <div class="flex justify-center my-2">
+                         <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </div>
+
+                    <!-- Perspectiva de Processos Internos -->
+                    <div class="text-center p-4 bg-green-100 text-green-800 rounded-lg shadow-md mb-4">
+                        <h5 class="text-lg font-semibold not-prose">PERSPECTIVA: PROCESSOS INTERNOS</h5>
+                        <p class="mt-2">Atualizar fluxos (SEI!) • Garantir rastreabilidade e transparência • Melhorar governança e integração</p>
+                    </div>
+
+                    <div class="flex justify-center my-2">
+                         <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </div>
+
+                    <!-- Perspectivas de Base -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="text-center p-4 bg-slate-100 text-slate-700 rounded-lg shadow-sm">
+                            <h5 class="text-lg font-semibold not-prose">PESSOAS</h5>
+                            <p class="mt-2 text-sm">Fortalecer cultura • Consolidar gestão (PCCS, Onboarding)</p>
+                        </div>
+                        <div class="text-center p-4 bg-slate-100 text-slate-700 rounded-lg shadow-sm">
+                            <h5 class="text-lg font-semibold not-prose">TECNOLOGIA</h5>
+                            <p class="mt-2 text-sm">Integrar sistemas • Melhorar infraestrutura • Garantir segurança</p>
+                        </div>
+                        <div class="text-center p-4 bg-slate-100 text-slate-700 rounded-lg shadow-sm">
+                            <h5 class="text-lg font-semibold not-prose">ORÇAMENTÁRIA</h5>
+                            <p class="mt-2 text-sm">Assegurar sustentabilidade • Ampliar fontes de receita</p>
+                        </div>
+                    </div>
+                    <div class="text-center p-4 bg-indigo-900 text-white rounded-lg shadow-lg mt-4">
+                        <h4 class="text-xl font-bold not-prose">VALORES</h4>
+                        <p class="mt-2 text-indigo-100">Ética • Colaboração • Respeito e Empatia • Agilidade e Eficiência</p>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        // Script para ativar o link do sumário com base no scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const tocLinks = document.querySelectorAll('#toc a');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.id;
+                        tocLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, { 
+                rootMargin: '-20% 0px -70% 0px', // Ativa quando a seção está no topo
+                threshold: 0.1 
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+            
+            // Ativa o primeiro link 'Apresentação' por padrão no load inicial
+             const firstLink = document.querySelector('#toc a[href="#apresentacao"]');
+             if(firstLink) firstLink.classList.add('active');
+        });
+    </script>
+
+</body>
+</html>
